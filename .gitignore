@@ -13,6 +13,7 @@ backend/dist/
 .env.local
 **/.env
 **/.env.local
+*.bak
 
 # Database files
 *.db

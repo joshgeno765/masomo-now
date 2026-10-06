@@ -25,15 +25,17 @@ const PORT = process.env.PORT || 5000
 app.use(helmet())
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://masomojoshua.netlify.app',
   'https://masomonow.com',
   'https://www.masomonow.com',
+  'https://masomo-now.pages.dev',
   process.env.FRONTEND_URL,
 ].filter(Boolean) as string[]
+// Cloudflare Pages preview deployments, e.g. https://abc123.masomo-now.pages.dev
+const pagesPreviewOrigin = /^https:\/\/[a-z0-9-]+\.masomo-now\.pages\.dev$/
 
 app.use(cors({
   origin: (origin, callback) => {
-    if (!origin || allowedOrigins.includes(origin)) {
+    if (!origin || allowedOrigins.includes(origin) || pagesPreviewOrigin.test(origin)) {
       callback(null, true)
     } else {
       callback(new Error(`CORS: origin ${origin} not allowed`))
@@ -79,7 +81,7 @@ app.use((err: Error, _req: express.Request, res: express.Response, _next: expres
 })
 
 // ── Start ─────────────────────────────────────────────────────────────────────
-// Migrations and the initial admin account are handled by railway.json's
+// Migrations and the initial admin account are handled by render.yaml's
 // startCommand (prisma migrate deploy && node prisma/seed.js) before this
 // process even starts — doing it again here used to silently overwrite
 // admin@masomonow.com's password back to a hardcoded default on every boot.
