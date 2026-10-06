@@ -1,0 +1,14 @@
+# Cloudflare Pages: static site (dist/) + API (functions/api) + D1 database
+name = "masomo-now"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "masomo-now-db"
+database_id = "c29807c4-5a51-4442-bee8-4f5fc794b7f7"
+migrations_dir = "migrations"
+
+# Secrets (set with `wrangler pages secret put <NAME>`, never committed):
+#   JWT_SECRET      — signs login tokens (required)
+#   RESEND_API_KEY  — enables notification emails (optional)

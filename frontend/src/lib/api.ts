@@ -2,7 +2,8 @@ import axios from 'axios'
 import { ApiResponse, Lead, LeadStatus, Appointment, AppointmentStatus, AppointmentWithLead, ConsultationFormData, PathwayFinderSubmission, User, CounselorInsights } from '../types'
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:5000',
+  // Empty in production: the API is served same-origin under /api by Cloudflare Pages Functions
+  baseURL: import.meta.env.VITE_API_URL ?? '',
   headers: { 'Content-Type': 'application/json' },
 })
 
@@ -16,7 +17,7 @@ api.interceptors.request.use((config) => {
 // ── Public ────────────────────────────────────────────────────────────────────
 
 export async function healthCheck(): Promise<{ status: string }> {
-  const res = await api.get('/health')
+  const res = await api.get('/api/health')
   return res.data
 }
 

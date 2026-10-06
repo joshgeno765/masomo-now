@@ -8,20 +8,29 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "test:e2e": "playwright test",
-    "test:e2e:ui": "playwright test --ui"
+    "test:e2e:ui": "playwright test --ui",
+    "typecheck:api": "tsc -p tsconfig.worker.json",
+    "pages:dev": "npm run build && wrangler pages dev",
+    "db:migrate:local": "wrangler d1 migrations apply masomo-now-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply masomo-now-db --remote",
+    "deploy": "npm run build && wrangler pages deploy"
   },
   "dependencies": {
     "@sentry/react": "^10.68.0",
     "axios": "^1.7.2",
+    "drizzle-orm": "^0.45.3",
+    "hono": "^4.13.13",
     "i18next": "^26.3.6",
     "i18next-browser-languagedetector": "^8.2.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-hot-toast": "^2.4.1",
     "react-i18next": "^17.0.9",
-    "react-router-dom": "^6.24.0"
+    "react-router-dom": "^6.24.0",
+    "zod": "^3.25.76"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261006.1",
     "@playwright/test": "^1.62.0",
     "@types/react": "^18.3.3",
     "@types/react-dom": "^18.3.0",
@@ -31,6 +40,7 @@
     "sharp": "^0.35.3",
     "tailwindcss": "^3.4.6",
     "typescript": "^5.2.2",
-    "vite": "^5.3.4"
+    "vite": "^5.3.4",
+    "wrangler": "^4.147.0"
   }
 }
