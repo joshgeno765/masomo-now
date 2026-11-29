@@ -1,10 +1,10 @@
 import { Hono } from 'hono'
 import { count, eq } from 'drizzle-orm'
 import { z } from 'zod'
-import { appointments, auditLogs, leads } from '../db/schema'
-import { background, getDb, parsePaging, readJson, type AppEnv } from '../env'
-import { sendAppointmentConfirmationEmail, sendNewAppointmentEmail } from '../lib/email'
-import { requireAuth } from '../middleware/auth'
+import { appointments, auditLogs, leads } from '../db/schema.js'
+import { background, getDb, parsePaging, readJson, siteLang, type AppEnv } from '../env.js'
+import { sendAppointmentConfirmationEmail, sendNewAppointmentEmail } from '../lib/email.js'
+import { requireAuth } from '../middleware/auth.js'
 
 const router = new Hono<AppEnv>()
 
@@ -66,10 +66,12 @@ router.post('/', async (c) => {
     performedBy: 'public_form',
   })
 
-  background(c, 'Email', sendNewAppointmentEmail(c.env, { ...validated, scheduledAt: appointment.scheduledAt }))
-  background(c, 'Confirmation email', sendAppointmentConfirmationEmail(c.env, {
+  const lang = siteLang(c)
+  background(c, 'Email', sendNewAppointmentEmail(c.env, lang, { ...validated, scheduledAt: appointment.scheduledAt }))
+  background(c, 'Confirmation email', sendAppointmentConfirmationEmail(c.env, lang, {
     name: validated.name,
     email: validated.email,
+    phone: validated.phone,
     destinationInterest: validated.destinationInterest,
     scheduledAt: appointment.scheduledAt,
   }))

@@ -1,6 +1,6 @@
 import { and, asc, count, eq, gte, inArray, lt } from 'drizzle-orm'
-import { appointments, auditLogs, leads, users } from '../db/schema'
-import type { Db } from '../env'
+import { appointments, auditLogs, leads, users } from '../db/schema.js'
+import type { Db } from '../env.js'
 
 const CONVERSION_TARGET = 10
 const CONSULTATION_TARGET = 15

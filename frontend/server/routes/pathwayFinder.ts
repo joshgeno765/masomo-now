@@ -1,10 +1,10 @@
 import { Hono } from 'hono'
 import { desc, eq, isNotNull } from 'drizzle-orm'
 import { z } from 'zod'
-import { auditLogs, leads } from '../db/schema'
-import { background, getDb, readJson, type AppEnv } from '../env'
-import { sendNewPathwayResultEmail } from '../lib/email'
-import { requireAuth } from '../middleware/auth'
+import { auditLogs, leads } from '../db/schema.js'
+import { background, getDb, readJson, siteLang, type AppEnv } from '../env.js'
+import { sendNewPathwayResultEmail, sendPathwayConfirmationEmail } from '../lib/email.js'
+import { requireAuth } from '../middleware/auth.js'
 
 const router = new Hono<AppEnv>()
 
@@ -70,12 +70,24 @@ router.post('/', async (c) => {
     performedBy: 'public_form',
   })
 
-  background(c, 'Email', sendNewPathwayResultEmail(c.env, {
+  // French if they browsed the French site OR chose French in the quiz
+  const lang = siteLang(c) === 'fr' || validated.quizAnswers.languagePreference === 'French' ? 'fr' : 'en'
+  const matches = validated.matchedResult.schools
+  background(c, 'Confirmation email', sendPathwayConfirmationEmail(c.env, lang, {
+    name: validated.name,
+    email: validated.email,
+    destinationInterest: validated.destinationInterest,
+    fieldOfInterest: validated.quizAnswers.fieldOfInterest,
+    timeline: validated.quizAnswers.timeline,
+    matches,
+  }))
+  background(c, 'Email', sendNewPathwayResultEmail(c.env, lang, {
     name: validated.name,
     email: validated.email,
     phone: validated.phone,
     country: validated.country,
     destinationInterest: validated.destinationInterest,
+    matches,
     quizAnswers: validated.quizAnswers,
   }))
 

@@ -1,6 +1,6 @@
 import { createMiddleware } from 'hono/factory'
 import { sign, verify } from 'hono/jwt'
-import type { AppEnv, AuthUser } from '../env'
+import type { AppEnv, AuthUser } from '../env.js'
 
 const TOKEN_TTL_SECONDS = 24 * 60 * 60
 

@@ -1,7 +1,7 @@
 import { Hono } from 'hono'
-import type { AppEnv } from '../env'
-import { runDigest } from '../lib/digest'
-import { requireAuth, requireRole } from '../middleware/auth'
+import type { AppEnv } from '../env.js'
+import { runDigest } from '../lib/digest.js'
+import { requireAuth, requireRole } from '../middleware/auth.js'
 
 const router = new Hono<AppEnv>()
 

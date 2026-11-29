@@ -1,8 +1,9 @@
 import axios from 'axios'
+import i18n from '../i18n'
 import { ApiResponse, Lead, LeadStatus, Appointment, AppointmentStatus, AppointmentWithLead, ConsultationFormData, PathwayFinderSubmission, User, CounselorInsights } from '../types'
 
 const api = axios.create({
-  // Empty in production: the API is served same-origin under /api by Cloudflare Pages Functions
+  // Empty in production: the API is served same-origin under /api by a Vercel Function
   baseURL: import.meta.env.VITE_API_URL ?? '',
   headers: { 'Content-Type': 'application/json' },
 })
@@ -11,6 +12,8 @@ const api = axios.create({
 api.interceptors.request.use((config) => {
   const token = localStorage.getItem('masomo_token')
   if (token) config.headers.Authorization = `Bearer ${token}`
+  // Lets the API send confirmation emails in the visitor's language
+  config.headers['X-Site-Lang'] = i18n.resolvedLanguage ?? i18n.language ?? 'en'
   return config
 })
 

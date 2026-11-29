@@ -2,13 +2,13 @@
 // Port of backend/src/index.ts — same routes, served same-origin under /api.
 import { Hono } from 'hono'
 import { secureHeaders } from 'hono/secure-headers'
-import type { AppEnv } from './env'
-import adminRouter from './routes/admin'
-import appointmentsRouter from './routes/appointments'
-import authRouter from './routes/auth'
-import leadsRouter from './routes/leads'
-import pathwayFinderRouter from './routes/pathwayFinder'
-import usersRouter from './routes/users'
+import type { AppEnv } from './env.js'
+import adminRouter from './routes/admin.js'
+import appointmentsRouter from './routes/appointments.js'
+import authRouter from './routes/auth.js'
+import leadsRouter from './routes/leads.js'
+import pathwayFinderRouter from './routes/pathwayFinder.js'
+import usersRouter from './routes/users.js'
 
 const app = new Hono<AppEnv>().basePath('/api')
 

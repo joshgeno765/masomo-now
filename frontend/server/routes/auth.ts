@@ -1,10 +1,10 @@
 import { Hono } from 'hono'
 import { eq } from 'drizzle-orm'
 import { z } from 'zod'
-import { users } from '../db/schema'
-import { getDb, readJson, type AppEnv } from '../env'
-import { hashPassword, verifyPassword } from '../lib/password'
-import { requireAuth, signToken } from '../middleware/auth'
+import { users } from '../db/schema.js'
+import { getDb, readJson, type AppEnv } from '../env.js'
+import { hashPassword, verifyPassword } from '../lib/password.js'
+import { requireAuth, signToken } from '../middleware/auth.js'
 
 const router = new Hono<AppEnv>()
 

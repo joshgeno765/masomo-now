@@ -1,13 +1,13 @@
 import { Hono } from 'hono'
 import { count, desc, eq, inArray } from 'drizzle-orm'
 import { z } from 'zod'
-import { auditLogs, leads, users } from '../db/schema'
-import { background, getDb, parsePaging, readJson, type AppEnv, type AuthUser } from '../env'
-import { toCsv } from '../lib/csv'
-import { sendNewLeadEmail } from '../lib/email'
-import { getInsightsForUser, getTeamProgress } from '../lib/insights'
-import { allOf, searchAny } from '../lib/query'
-import { requireAuth } from '../middleware/auth'
+import { auditLogs, leads, users } from '../db/schema.js'
+import { background, getDb, parsePaging, readJson, siteLang, type AppEnv, type AuthUser } from '../env.js'
+import { toCsv } from '../lib/csv.js'
+import { sendInquiryConfirmationEmail, sendNewLeadEmail } from '../lib/email.js'
+import { getInsightsForUser, getTeamProgress } from '../lib/insights.js'
+import { allOf, searchAny } from '../lib/query.js'
+import { requireAuth } from '../middleware/auth.js'
 
 const router = new Hono<AppEnv>()
 
@@ -64,7 +64,9 @@ router.post('/', async (c) => {
     performedBy: 'public_form',
   })
 
-  background(c, 'Email', sendNewLeadEmail(c.env, lead))
+  const lang = siteLang(c)
+  background(c, 'Email', sendNewLeadEmail(c.env, lang, lead))
+  background(c, 'Confirmation email', sendInquiryConfirmationEmail(c.env, lang, lead))
 
   return c.json({
     success: true,

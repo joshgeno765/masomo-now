@@ -1,7 +1,7 @@
 import { and, asc, desc, gte, lt } from 'drizzle-orm'
-import { appointments, digestRuns, leads } from '../db/schema'
-import { getDb, type Bindings } from '../env'
-import { sendDailyDigestEmail } from './email'
+import { appointments, digestRuns, leads } from '../db/schema.js'
+import { getDb, type Bindings } from '../env.js'
+import { sendDailyDigestEmail } from './email.js'
 
 export async function runDigest(env: Bindings): Promise<void> {
   const db = getDb(env)
