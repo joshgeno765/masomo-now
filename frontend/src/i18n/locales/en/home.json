@@ -207,5 +207,43 @@
       "title": "Work in Canada: school comes first",
       "body": "Students can work limited hours during classes and full-time during scheduled school breaks. We recommend planning to work mainly during breaks, so you can focus on your studies. Do not count on part-time work to cover the costs above."
     }
+  },
+  "culture": {
+    "eyebrow": "Culture shock is real",
+    "title": "In Canada, nobody will chase you. You are fully in charge of yourself.",
+    "intro": "Canada is a highly independent culture. That freedom is great, but it also means every mistake is yours to fix. Students who do well are the ones who do everything on time, carefully and precisely, from day one.",
+    "items": [
+      {
+        "icon": "⏰",
+        "title": "Time is exact",
+        "desc": "9:00 means 9:00. Being late to class, an exam or a job interview is seen as disrespectful, and late assignments often lose marks or get a zero."
+      },
+      {
+        "icon": "📚",
+        "title": "No one reminds you",
+        "desc": "Professors give the deadlines once, in the course outline. Nobody follows up. You must read every outline, email and portal message yourself."
+      },
+      {
+        "icon": "⚖️",
+        "title": "Rules are followed to the letter",
+        "desc": "Copying, sharing answers or using AI without permission is academic misconduct and can get you expelled. Your study permit conditions, rent contract and taxes must be followed exactly too."
+      },
+      {
+        "icon": "🙋",
+        "title": "You must speak up for yourself",
+        "desc": "If you are struggling, it is your job to ask: email your instructor, go to office hours, book student services. Staying quiet is read as everything being fine."
+      },
+      {
+        "icon": "🏠",
+        "title": "You run your whole life",
+        "desc": "Cooking, cleaning, laundry, groceries, paying rent and bills on time, budgeting every dollar. There is no family nearby to help."
+      },
+      {
+        "icon": "❄️",
+        "title": "Winter and loneliness hit hard",
+        "desc": "Long, dark, cold winters and being far from home can bring homesickness. Plan for it: warm clothes, a routine, friends, and your school's counselling services."
+      }
+    ],
+    "closing": "Come ready to be independent, organised and precise in everything you do. We will prepare you for this before you leave."
   }
 }

@@ -61,6 +61,7 @@ export default function HomePage() {
   const features = t('whyChooseUs.features', { returnObjects: true }) as Feature[]
   const whoWeHelp = t('whoWeHelp.items', { returnObjects: true }) as WhoWeHelpItem[]
   const testimonials = t('testimonials.items', { returnObjects: true }) as Testimonial[]
+  const cultureItems = t('culture.items', { returnObjects: true }) as FmcHighlightItem[]
   const facts = t('factsBand.items', { returnObjects: true }) as Fact[]
   const fmcHighlightItems = t('fmcHighlight.items', { returnObjects: true }) as FmcHighlightItem[]
 
@@ -148,6 +149,25 @@ export default function HomePage() {
           </div>
           <p className="text-navy font-semibold mt-8 mb-5">{t('cost.disclaimer')}</p>
           <Link to="/consultation" className="inline-flex items-center gap-2 bg-navy text-white font-bold px-7 py-3.5 rounded-lg hover:bg-navy-mid transition-colors duration-150">{t('cost.cta')}</Link>
+        </div>
+      </section>
+
+      {/* Culture shock: the independent culture students must be ready for */}
+      <section className="bg-navy px-6 py-14 md:py-20 border-t-8 border-brand-gold" aria-labelledby="culture-title">
+        <div className="max-w-6xl mx-auto">
+          <p className="text-brand-gold text-xs md:text-sm font-extrabold uppercase tracking-widest mb-3 text-center">⚠️ {t('culture.eyebrow')}</p>
+          <h2 id="culture-title" className="font-serif text-3xl md:text-5xl text-white font-bold leading-tight mb-5 text-center max-w-4xl mx-auto">{t('culture.title')}</h2>
+          <p className="text-white/85 text-base md:text-lg text-center max-w-3xl mx-auto mb-10">{t('culture.intro')}</p>
+          <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {cultureItems.map((item) => (
+              <li key={item.title} className="bg-white rounded-2xl p-6 shadow-xl border-t-4 border-brand-gold">
+                <span className="text-3xl block mb-3" aria-hidden="true">{item.icon}</span>
+                <p className="text-navy font-extrabold text-lg mb-2">{item.title}</p>
+                <p className="text-gray-700 text-sm leading-relaxed">{item.desc}</p>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 bg-brand-gold text-navy font-extrabold text-lg md:text-xl text-center rounded-2xl px-6 py-5 max-w-4xl mx-auto">{t('culture.closing')}</p>
         </div>
       </section>
 

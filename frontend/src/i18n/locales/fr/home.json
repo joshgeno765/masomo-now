@@ -207,5 +207,43 @@
       "title": "Travailler au Canada : les études d'abord",
       "body": "Les étudiants peuvent travailler un nombre d'heures limité pendant les cours et à temps plein pendant les congés scolaires prévus. Nous recommandons de travailler surtout pendant les congés, pour rester concentré sur vos études. Ne comptez pas sur un emploi à temps partiel pour couvrir les coûts ci-dessus."
     }
+  },
+  "culture": {
+    "eyebrow": "Le choc culturel est réel",
+    "title": "Au Canada, personne ne viendra vous chercher. Vous êtes entièrement responsable de vous-même.",
+    "intro": "Le Canada a une culture très indépendante. Cette liberté est une chance, mais chaque erreur est à vous de la corriger. Les étudiants qui réussissent sont ceux qui font tout à temps, avec soin et précision, dès le premier jour.",
+    "items": [
+      {
+        "icon": "⏰",
+        "title": "L'heure, c'est l'heure",
+        "desc": "9 h veut dire 9 h. Arriver en retard en cours, à un examen ou à un entretien est vu comme un manque de respect, et les travaux remis en retard perdent souvent des points ou reçoivent zéro."
+      },
+      {
+        "icon": "📚",
+        "title": "Personne ne vous rappelle rien",
+        "desc": "Les professeurs donnent les dates limites une seule fois, dans le plan de cours. Personne ne relance. Vous devez lire vous-même chaque plan de cours, courriel et message du portail."
+      },
+      {
+        "icon": "⚖️",
+        "title": "Les règles sont appliquées à la lettre",
+        "desc": "Copier, partager des réponses ou utiliser l'IA sans autorisation est une faute académique qui peut mener à l'expulsion. Les conditions de votre permis d'études, votre bail et vos impôts doivent aussi être respectés exactement."
+      },
+      {
+        "icon": "🙋",
+        "title": "Vous devez demander de l'aide vous-même",
+        "desc": "Si vous avez des difficultés, c'est à vous de le dire : écrivez à votre professeur, allez aux heures de bureau, contactez les services aux étudiants. Le silence est compris comme « tout va bien »."
+      },
+      {
+        "icon": "🏠",
+        "title": "Vous gérez toute votre vie",
+        "desc": "Cuisine, ménage, lessive, courses, loyer et factures payés à temps, budget au dollar près. Votre famille n'est pas là pour aider."
+      },
+      {
+        "icon": "❄️",
+        "title": "L'hiver et la solitude sont difficiles",
+        "desc": "Les hivers longs, sombres et froids, et la distance avec la famille peuvent causer le mal du pays. Préparez-vous : vêtements chauds, routine, amis et services de counselling de votre école."
+      }
+    ],
+    "closing": "Venez prêt à être indépendant, organisé et précis dans tout ce que vous faites. Nous vous y préparons avant votre départ."
   }
 }
