@@ -118,6 +118,39 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Cost highlight: what a 2-year program really costs */}
+      <section className="bg-brand-gold px-6 py-12 md:py-16" aria-labelledby="cost-title">
+        <div className="max-w-5xl mx-auto text-center">
+          <p className="text-navy text-xs md:text-sm font-extrabold uppercase tracking-widest mb-3">{t('cost.eyebrow')}</p>
+          <h2 id="cost-title" className="font-serif text-3xl md:text-5xl text-navy font-bold leading-tight mb-8">{t('cost.title')}</h2>
+          <div className="grid gap-4 md:grid-cols-[1fr_auto_1fr_auto_1fr] items-stretch">
+            <div className="bg-navy text-white rounded-2xl p-6 shadow-2xl ring-4 ring-white">
+              <p className="text-sm font-bold uppercase tracking-wider text-brand-gold-light mb-2">{t('cost.living.label')}</p>
+              <p className="text-4xl md:text-5xl font-black">{t('cost.living.amount')}</p>
+              <p className="text-sm text-white/80 mt-2">{t('cost.living.note')}</p>
+            </div>
+            <span className="text-navy text-4xl font-black self-center" aria-hidden="true">+</span>
+            <div className="bg-navy text-white rounded-2xl p-6 shadow-2xl ring-4 ring-white">
+              <p className="text-sm font-bold uppercase tracking-wider text-brand-gold-light mb-2">{t('cost.tuition.label')}</p>
+              <p className="text-4xl md:text-5xl font-black">{t('cost.tuition.amount')}</p>
+              <p className="text-sm text-white/80 mt-2">{t('cost.tuition.note')}</p>
+            </div>
+            <span className="text-navy text-4xl font-black self-center" aria-hidden="true">+</span>
+            <div className="bg-navy text-white rounded-2xl p-6 shadow-2xl ring-4 ring-white">
+              <p className="text-sm font-bold uppercase tracking-wider text-brand-gold-light mb-2">{t('cost.extra.label')}</p>
+              <p className="text-4xl md:text-5xl font-black">{t('cost.extra.amount')}</p>
+              <p className="text-sm text-white/80 mt-2">{t('cost.extra.note')}</p>
+            </div>
+          </div>
+          <div className="mt-8 bg-white text-navy rounded-2xl p-6 shadow-xl border-l-8 border-navy text-left max-w-3xl mx-auto">
+            <p className="font-extrabold text-lg md:text-xl mb-1">{t('cost.work.title')}</p>
+            <p className="text-gray-700">{t('cost.work.body')}</p>
+          </div>
+          <p className="text-navy font-semibold mt-8 mb-5">{t('cost.disclaimer')}</p>
+          <Link to="/consultation" className="inline-flex items-center gap-2 bg-navy text-white font-bold px-7 py-3.5 rounded-lg hover:bg-navy-mid transition-colors duration-150">{t('cost.cta')}</Link>
+        </div>
+      </section>
+
       {/* FMCSP Benefit Highlight */}
       <section className="py-8 px-6">
         <div className="max-w-4xl mx-auto bg-navy text-white rounded-2xl p-8 shadow-2xl border border-brand-gold/20">

@@ -41,10 +41,26 @@
   "whyChooseUs": {
     "title": "Pourquoi choisir Masomowewewe?",
     "features": [
-      { "icon": "🛂", "title": "Soutien par un CRIC agréé", "description": "Un accompagnement professionnel en immigration soutenu par des consultants canadiens agréés." },
-      { "icon": "🎓", "title": "Établissements partenaires de confiance", "description": "Étudiez dans des collèges et universités soigneusement sélectionnés dans huit pays." },
-      { "icon": "🎯", "title": "Accompagnement personnalisé", "description": "Chaque étudiant reçoit des conseils adaptés à ses objectifs, son budget et son parcours académique." },
-      { "icon": "🤝", "title": "Un accompagnement de bout en bout", "description": "De votre première consultation jusqu'à votre installation sur votre nouveau campus." }
+      {
+        "icon": "🛂",
+        "title": "Soutien par un CRIC agréé",
+        "description": "Un accompagnement professionnel en immigration soutenu par des consultants canadiens agréés."
+      },
+      {
+        "icon": "🎓",
+        "title": "Établissements partenaires de confiance",
+        "description": "Étudiez dans des collèges et universités soigneusement sélectionnés dans huit pays."
+      },
+      {
+        "icon": "🎯",
+        "title": "Accompagnement personnalisé",
+        "description": "Chaque étudiant reçoit des conseils adaptés à ses objectifs, son budget et son parcours académique."
+      },
+      {
+        "icon": "🤝",
+        "title": "Un accompagnement de bout en bout",
+        "description": "De votre première consultation jusqu'à votre installation sur votre nouveau campus."
+      }
     ]
   },
   "destinationsShowcase": {
@@ -78,26 +94,59 @@
     "title": "Un accompagnement à chaque étape",
     "findPathway": "Trouvez votre filière →",
     "items": [
-      { "title": "Diplômés du secondaire", "description": "Commencez votre parcours universitaire à l'étranger." },
-      { "title": "Transfert universitaire", "description": "Transférez vos crédits vers un diplôme universitaire." },
-      { "title": "Diplôme et certificat", "description": "Choisissez parmi des programmes axés sur la carrière." },
-      { "title": "Métiers spécialisés", "description": "Formation pratique avec possibilités de stages coopératifs." }
+      {
+        "title": "Diplômés du secondaire",
+        "description": "Commencez votre parcours universitaire à l'étranger."
+      },
+      {
+        "title": "Transfert universitaire",
+        "description": "Transférez vos crédits vers un diplôme universitaire."
+      },
+      {
+        "title": "Diplôme et certificat",
+        "description": "Choisissez parmi des programmes axés sur la carrière."
+      },
+      {
+        "title": "Métiers spécialisés",
+        "description": "Formation pratique avec possibilités de stages coopératifs."
+      }
     ]
   },
   "fmcHighlight": {
     "title": "Pourquoi postuler dans le cadre du pilote FMCSP?",
     "items": [
-      { "icon": "⚡", "title": "Traitement prioritaire", "desc": "Les demandes FMCSP sont traitées plus rapidement que les permis d'études standards." },
-      { "icon": "🍁", "title": "Une voie vers la résidence permanente", "desc": "Obtenir votre diplôme hors Québec renforce votre profil Entrée express." },
-      { "icon": "🏠", "title": "Accompagnement complet à l'installation et à l'arrivée", "desc": "Nous vous préparons à la vie au Canada, de votre départ jusqu'à votre arrivée." }
+      {
+        "icon": "⚡",
+        "title": "Traitement prioritaire",
+        "desc": "Les demandes FMCSP sont traitées plus rapidement que les permis d'études standards."
+      },
+      {
+        "icon": "🍁",
+        "title": "Une voie vers la résidence permanente",
+        "desc": "Obtenir votre diplôme hors Québec renforce votre profil Entrée express."
+      },
+      {
+        "icon": "🏠",
+        "title": "Accompagnement complet à l'installation et à l'arrivée",
+        "desc": "Nous vous préparons à la vie au Canada, de votre départ jusqu'à votre arrivée."
+      }
     ],
     "cta": "Commencez votre évaluation FMCSP →"
   },
   "factsBand": {
     "items": [
-      { "value": "8", "label": "Destinations d'études" },
-      { "value": "21", "label": "Établissements partenaires" },
-      { "value": "1:1", "label": "Accompagnement personnalisé" }
+      {
+        "value": "8",
+        "label": "Destinations d'études"
+      },
+      {
+        "value": "21",
+        "label": "Établissements partenaires"
+      },
+      {
+        "value": "1:1",
+        "label": "Accompagnement personnalisé"
+      }
     ]
   },
   "partners": {
@@ -108,9 +157,21 @@
   "testimonials": {
     "title": "Témoignages de réussite",
     "items": [
-      { "name": "Felix Omondi", "dest": "Major de promotion", "video": true },
-      { "name": "Amara M.", "dest": "BCIT, Colombie-Britannique", "quote": "Masomowewewe a rendu simple ce qui semblait impossible. De ma candidature au BCIT jusqu'à mon permis d'études — chaque étape a été accompagnée. Je suis maintenant à Vancouver." },
-      { "name": "Jean-Pierre M.", "dest": "Collège Boréal, Ontario", "quote": "Je venais de la RDC et je ne pensais pas qu'étudier au Canada était possible. Masomowewewe a trouvé le pilote FMC pour moi — j'étudie maintenant en français en Ontario." }
+      {
+        "name": "Felix Omondi",
+        "dest": "Major de promotion",
+        "video": true
+      },
+      {
+        "name": "Amara M.",
+        "dest": "BCIT, Colombie-Britannique",
+        "quote": "Masomowewewe a rendu simple ce qui semblait impossible. De ma candidature au BCIT jusqu'à mon permis d'études — chaque étape a été accompagnée. Je suis maintenant à Vancouver."
+      },
+      {
+        "name": "Jean-Pierre M.",
+        "dest": "Collège Boréal, Ontario",
+        "quote": "Je venais de la RDC et je ne pensais pas qu'étudier au Canada était possible. Masomowewewe a trouvé le pilote FMC pour moi — j'étudie maintenant en français en Ontario."
+      }
     ]
   },
   "graduation": {
@@ -121,5 +182,30 @@
     "body": "Réservez une consultation gratuite avec l'un de nos conseillers et recevez une filière d'études personnalisée selon vos objectifs académiques.",
     "bookFree": "Réserver une consultation gratuite",
     "findPathway": "Trouvez votre filière →"
+  },
+  "cost": {
+    "eyebrow": "À savoir avant de partir",
+    "title": "Le vrai coût des études au Canada (programme de 2 ans)",
+    "living": {
+      "label": "Frais de subsistance",
+      "amount": "60 000 $",
+      "note": "CAD, pour les deux ans"
+    },
+    "tuition": {
+      "label": "Frais de scolarité",
+      "amount": "Variables",
+      "note": "Selon votre établissement et votre programme"
+    },
+    "extra": {
+      "label": "Fonds supplémentaires",
+      "amount": "20 000 $",
+      "note": "CAD, sur les deux ans"
+    },
+    "disclaimer": "Coûts estimés en dollars canadiens. Réservez une consultation gratuite pour une estimation exacte.",
+    "cta": "Obtenir mon estimation exacte →",
+    "work": {
+      "title": "Travailler au Canada : les études d'abord",
+      "body": "Les étudiants peuvent travailler un nombre d'heures limité pendant les cours et à temps plein pendant les congés scolaires prévus. Nous recommandons de travailler surtout pendant les congés, pour rester concentré sur vos études. Ne comptez pas sur un emploi à temps partiel pour couvrir les coûts ci-dessus."
+    }
   }
 }

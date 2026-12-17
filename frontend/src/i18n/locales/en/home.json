@@ -41,10 +41,26 @@
   "whyChooseUs": {
     "title": "Why Choose Masomowewewe?",
     "features": [
-      { "icon": "🛂", "title": "RCIC Licensed Support", "description": "Professional immigration guidance backed by licensed Canadian consultants." },
-      { "icon": "🎓", "title": "Trusted Partner Institutions", "description": "Study at carefully selected colleges and universities across eight countries." },
-      { "icon": "🎯", "title": "Personalized Guidance", "description": "Every student receives advice tailored to their goals, budget, and academic background." },
-      { "icon": "🤝", "title": "End-to-End Support", "description": "From your first consultation until you settle into your new campus." }
+      {
+        "icon": "🛂",
+        "title": "RCIC Licensed Support",
+        "description": "Professional immigration guidance backed by licensed Canadian consultants."
+      },
+      {
+        "icon": "🎓",
+        "title": "Trusted Partner Institutions",
+        "description": "Study at carefully selected colleges and universities across eight countries."
+      },
+      {
+        "icon": "🎯",
+        "title": "Personalized Guidance",
+        "description": "Every student receives advice tailored to their goals, budget, and academic background."
+      },
+      {
+        "icon": "🤝",
+        "title": "End-to-End Support",
+        "description": "From your first consultation until you settle into your new campus."
+      }
     ]
   },
   "destinationsShowcase": {
@@ -78,26 +94,59 @@
     "title": "Support for every stage",
     "findPathway": "Find your pathway →",
     "items": [
-      { "title": "High School Graduates", "description": "Start your undergraduate journey abroad." },
-      { "title": "University Transfer", "description": "Transfer credits into a university degree." },
-      { "title": "Degree & Diploma", "description": "Choose from career-focused programs." },
-      { "title": "Trades", "description": "Hands-on training with co-op opportunities." }
+      {
+        "title": "High School Graduates",
+        "description": "Start your undergraduate journey abroad."
+      },
+      {
+        "title": "University Transfer",
+        "description": "Transfer credits into a university degree."
+      },
+      {
+        "title": "Degree & Diploma",
+        "description": "Choose from career-focused programs."
+      },
+      {
+        "title": "Trades",
+        "description": "Hands-on training with co-op opportunities."
+      }
     ]
   },
   "fmcHighlight": {
     "title": "Why Apply Under the FMCSP Pilot Program?",
     "items": [
-      { "icon": "⚡", "title": "Priority Processing", "desc": "FMCSP applications are processed faster than standard study permits." },
-      { "icon": "🍁", "title": "A Pathway Toward Permanent Residence", "desc": "Graduating outside Quebec strengthens your Express Entry profile." },
-      { "icon": "🏠", "title": "Full Settlement & Arrival Support", "desc": "We prepare you for life in Canada, from pre-departure to arrival." }
+      {
+        "icon": "⚡",
+        "title": "Priority Processing",
+        "desc": "FMCSP applications are processed faster than standard study permits."
+      },
+      {
+        "icon": "🍁",
+        "title": "A Pathway Toward Permanent Residence",
+        "desc": "Graduating outside Quebec strengthens your Express Entry profile."
+      },
+      {
+        "icon": "🏠",
+        "title": "Full Settlement & Arrival Support",
+        "desc": "We prepare you for life in Canada, from pre-departure to arrival."
+      }
     ],
     "cta": "Start Your FMCSP Assessment →"
   },
   "factsBand": {
     "items": [
-      { "value": "8", "label": "Study Destinations" },
-      { "value": "21", "label": "Partner Institutions" },
-      { "value": "1:1", "label": "Personalized Advising" }
+      {
+        "value": "8",
+        "label": "Study Destinations"
+      },
+      {
+        "value": "21",
+        "label": "Partner Institutions"
+      },
+      {
+        "value": "1:1",
+        "label": "Personalized Advising"
+      }
     ]
   },
   "partners": {
@@ -108,9 +157,21 @@
   "testimonials": {
     "title": "Student Success Stories",
     "items": [
-      { "name": "Felix Omondi", "dest": "Valedictorian", "video": true },
-      { "name": "Amara M.", "dest": "BCIT, British Columbia", "quote": "Masomowewewe made what seemed impossible feel completely manageable. From my BCIT application to my study permit — every step was guided. I'm now in Vancouver." },
-      { "name": "Jean-Pierre M.", "dest": "Collège Boréal, Ontario", "quote": "I came from DRC and didn't think studying in Canada was possible. Masomowewewe found the FMC pilot for me — now I'm studying in French in Ontario." }
+      {
+        "name": "Felix Omondi",
+        "dest": "Valedictorian",
+        "video": true
+      },
+      {
+        "name": "Amara M.",
+        "dest": "BCIT, British Columbia",
+        "quote": "Masomowewewe made what seemed impossible feel completely manageable. From my BCIT application to my study permit — every step was guided. I'm now in Vancouver."
+      },
+      {
+        "name": "Jean-Pierre M.",
+        "dest": "Collège Boréal, Ontario",
+        "quote": "I came from DRC and didn't think studying in Canada was possible. Masomowewewe found the FMC pilot for me — now I'm studying in French in Ontario."
+      }
     ]
   },
   "graduation": {
@@ -121,5 +182,30 @@
     "body": "Book a free consultation with one of our advisors and receive a personalized study pathway based on your academic goals.",
     "bookFree": "Book Free Consultation",
     "findPathway": "Find Your Pathway →"
+  },
+  "cost": {
+    "eyebrow": "Know before you go",
+    "title": "What it really costs to study in Canada (2-year program)",
+    "living": {
+      "label": "Living expenses",
+      "amount": "$60,000",
+      "note": "CAD, for the two years"
+    },
+    "tuition": {
+      "label": "Tuition",
+      "amount": "Varies",
+      "note": "Depends on your school and program"
+    },
+    "extra": {
+      "label": "Extra funds",
+      "amount": "$20,000",
+      "note": "CAD, over the two years"
+    },
+    "disclaimer": "Estimated costs in Canadian dollars. Book a free consultation for your exact estimate.",
+    "cta": "Get my exact estimate →",
+    "work": {
+      "title": "Work in Canada: school comes first",
+      "body": "Students can work limited hours during classes and full-time during scheduled school breaks. We recommend planning to work mainly during breaks, so you can focus on your studies. Do not count on part-time work to cover the costs above."
+    }
   }
 }
