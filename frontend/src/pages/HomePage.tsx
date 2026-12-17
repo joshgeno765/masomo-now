@@ -154,7 +154,7 @@ export default function HomePage() {
 
       <TextImageSplit
         image="/images/seminars/seminar-4.webp"
-        alt="Masomo Now counselor presenting Northern Lights College's British Columbia campuses"
+        alt="Masomowewewe counselor presenting Northern Lights College's British Columbia campuses"
         title={t('welcome.title')}
         imageSide="left"
         cta={<Link to="/about" className="text-brand-blue text-sm font-bold hover:underline">{t('welcome.learnMore')}</Link>}
@@ -283,7 +283,7 @@ export default function HomePage() {
           <figure className="max-w-sm mx-auto rounded-2xl overflow-hidden shadow-sm">
             <img
               src="/images/team/graduation-1.webp"
-              alt="A Masomo Now / ELIMU student at their Canadian convocation"
+              alt="A Masomowewewe / ELIMU student at their Canadian convocation"
               loading="lazy"
               className="w-full h-96 object-cover object-top photo-grade"
             />
